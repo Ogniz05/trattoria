@@ -1,0 +1,169 @@
+.wrapper {
+  background: var(--color-crema-dark);
+  min-height: 600px;
+  display: flex;
+}
+
+.inner {
+  padding: var(--spacing-3xl) var(--spacing-2xl);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Header ─────────────────────────────────────────── */
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  color: var(--color-mattone);
+  margin-top: var(--spacing-xs);
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+  margin-bottom: var(--spacing-xl);
+  max-width: 380px;
+}
+
+/* ─── Phone CTA ──────────────────────────────────────── */
+.phoneCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--color-mattone);
+  color: var(--color-white);
+  text-decoration: none;
+  padding: 1.1rem 2rem;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+  align-self: flex-start;
+  margin-bottom: var(--spacing-sm);
+}
+
+.phoneCta:hover {
+  background: var(--color-mattone-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(139, 69, 19, 0.3);
+}
+
+.phoneIcon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  color: var(--color-oro);
+}
+
+.phoneNumber {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.priceHint {
+  font-size: 0.825rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-xl);
+  max-width: 100%;
+}
+
+.priceHint strong {
+  color: var(--color-mattone);
+}
+
+/* ─── Hours table ────────────────────────────────────── */
+.hoursBlock {
+  margin-bottom: var(--spacing-lg);
+}
+
+.hoursTitle {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-mattone);
+  margin-bottom: var(--spacing-sm);
+}
+
+.hoursTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.hoursRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.hoursRow:last-child {
+  border-bottom: none;
+}
+
+.hoursDay {
+  font-size: 0.825rem;
+  font-weight: 500;
+  color: var(--color-carbone);
+  min-width: 95px;
+}
+
+.hoursTimes {
+  font-size: 0.825rem;
+  color: var(--color-text-secondary);
+  text-align: right;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.hoursSep {
+  color: var(--color-oro);
+  opacity: 0.6;
+}
+
+.lunchOnly {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+  letter-spacing: 0.03em;
+}
+
+/* ─── Feature badges ─────────────────────────────────── */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: var(--spacing-md);
+}
+
+.badge {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+  background: rgba(139, 69, 19, 0.07);
+  border: 1px solid rgba(139, 69, 19, 0.15);
+  padding: 4px 10px;
+  border-radius: 100px;
+}
+
+/* ─── Responsive ─────────────────────────────────────── */
+@media (max-width: 768px) {
+  .inner {
+    padding: var(--spacing-xl) var(--spacing-lg);
+  }
+
+  .phoneCta {
+    align-self: stretch;
+    justify-content: center;
+  }
+}

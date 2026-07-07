@@ -1,0 +1,158 @@
+{
+  "restaurant": {
+    "name": "Locanda La Costanza",
+    "subtitle": "Trattoria",
+    "tagline": "Cucina piemontese autentica a Torino",
+    "phone": "+39 375 840 7900",
+    "email": "Locandalacostanza@gmail.com",
+    "address": "Via Arvier, 14, 10141 Torino TO",
+    "addressShort": "Via Arvier 14, Torino",
+    "priceRange": "20–40€ a persona",
+    "hours": {
+      "monday":    { "lunch": "12:00–14:30", "dinner": "19:00–22:30" },
+      "tuesday":   { "lunch": "12:00–14:30", "dinner": null },
+      "wednesday": { "lunch": "12:00–14:30", "dinner": "19:00–22:30" },
+      "thursday":  { "lunch": "12:00–14:30", "dinner": "19:00–22:30" },
+      "friday":    { "lunch": "12:00–14:30", "dinner": "19:00–23:00" },
+      "saturday":  { "lunch": "12:00–14:30", "dinner": "19:00–23:00" },
+      "sunday":    { "lunch": "12:00–15:30", "dinner": null }
+    },
+    "features": {
+      "accessibility": [
+        "Bagno accessibile in sedia a rotelle",
+        "Ingresso accessibile in sedia a rotelle",
+        "Tavoli accessibili in sedia a rotelle"
+      ],
+      "services": [
+        "Tavoli all'aperto",
+        "Consegna a domicilio",
+        "Asporto",
+        "Consumazione sul posto"
+      ],
+      "highlights": [
+        "Ottima carta dei vini",
+        "Ottimi dessert",
+        "Ottimo caffè"
+      ],
+      "payment": [
+        "Carte di credito",
+        "Carte di debito",
+        "Pagamenti mobile NFC"
+      ],
+      "kids": ["Adatto ai bambini", "Seggioloni per bambini"],
+      "parking": ["Parcheggio gratuito", "Parcheggio in strada gratuito"],
+      "pets": ["Cani ammessi"]
+    }
+  },
+  "menu": {
+    "note": "Coperto: € 2,00 · *Alimenti che potrebbero essere congelati/surgelati",
+    "antipastiTerra": [
+      { "id": "at1", "name": "Vitello tonnato", "desc": null, "price": "€ 12,00" },
+      { "id": "at2", "name": "Antipasto salumi, formaggi, salsiccia tipo Bra, tomino con acciuga, olive", "desc": null, "price": "€ 16,00" },
+      { "id": "at3", "name": "Battuta di fassona con crumble di taralli aromatizzati alle erbe, stracciatella e pomodorino", "desc": null, "price": "€ 14,00" },
+      { "id": "at4", "name": "Flan di cavolo viola con fonduta, giardiniera alla piemontese e acciughe al verde", "desc": null, "price": "€ 16,00" }
+    ],
+    "antipastiMare": [
+      { "id": "am1", "name": "Polpo e patate", "desc": null, "price": "€ 15,00" },
+      { "id": "am2", "name": "Cozze con bruschette a scelta: diavola, tarantina o marinara", "desc": null, "price": "€ 12,00", "frozen": true }
+    ],
+    "primiTerra": [
+      { "id": "pt1", "name": "Agnolotti piemontesi al burro e salvia", "desc": null, "price": "€ 14,00" },
+      { "id": "pt2", "name": "Agnolotti piemontesi al sugo d'arrosto", "desc": null, "price": "€ 16,00" },
+      { "id": "pt3", "name": "Pappardelle alla Corte d'Assise", "desc": "aglio, olio, peperoncino, sugo, prezzemolo, pecorino", "price": "€ 14,00" },
+      { "id": "pt4", "name": "Pappardella alla Monferrina con letto di Castelmagno e ragù di salsiccia rosolato al vino rosso", "desc": null, "price": "€ 16,00" },
+      { "id": "pt5", "name": "Tajarin burro, acciughe, aromatizzati con olio al tartufo", "desc": null, "price": "€ 16,00" },
+      { "id": "pt6", "name": "Tagliatelle con pollo sfilacciato e funghi porcini", "desc": null, "price": "€ 16,00", "frozen": true }
+    ],
+    "primiMare": [
+      { "id": "pm1", "name": "Linguine alle vongole veraci", "desc": null, "price": "€ 16,00", "frozen": true },
+      { "id": "pm2", "name": "Linguine all'astice", "desc": null, "price": "€ 22,00" }
+    ],
+    "secondiTerra": [
+      { "id": "st1", "name": "Tagliata di sottofiletto con patate", "desc": null, "price": "€ 20,00" },
+      { "id": "st2", "name": "Costolette d'agnello alla griglia con patate al forno", "desc": null, "price": "€ 18,00" },
+      { "id": "st3", "name": "Rolatina di coniglio ripiena con pasta di salsiccia, lardo, bieta, uovo, nocciole, servita con carote julienne al burro e rosmarino e cipollotti in agrodolce", "desc": null, "price": "€ 18,00" },
+      { "id": "st4", "name": "Guancia di vitello con patate oppure verdure grigliate", "desc": null, "price": "€ 18,00" }
+    ],
+    "secondiMare": [
+      { "id": "sm1", "name": "Pesce spada alla griglia con patate e verdure grigliate", "desc": null, "price": "€ 18,00", "frozen": true },
+      { "id": "sm2", "name": "Frittura di pesce con patate (calamari, acquarelle e gamberoni)", "desc": null, "price": "€ 18,00", "frozen": true },
+      { "id": "sm3", "name": "Orata alla griglia con patate e verdure grigliate", "desc": null, "price": "€ 22,00", "frozen": true }
+    ],
+    "contorni": [
+      { "id": "c1", "name": "Patate al forno", "desc": null, "price": "€ 4,00" },
+      { "id": "c2", "name": "Zucchine e melanzane grigliate", "desc": null, "price": "€ 5,00" }
+    ],
+    "dolci": [
+      { "id": "d1", "name": "Bonet piemontese alla vecchia maniera", "desc": null, "price": "€ 5,00" },
+      { "id": "d2", "name": "Panna cotta al caramello", "desc": null, "price": "€ 5,00" },
+      { "id": "d3", "name": "Crema di zabaglione con torcetti artigianali", "desc": null, "price": "€ 5,00" },
+      { "id": "d4", "name": "Crema di Cogne con torcetti artigianali", "desc": "cioccolato, panna, uova e grappa al Moscato", "price": "€ 6,00" },
+      { "id": "d5", "name": "Torta di nocciole con base fonduta di zabaglione", "desc": null, "price": "€ 6,00" },
+      { "id": "d6", "name": "Tiramisù classico", "desc": null, "price": "€ 5,00" }
+    ]
+  },
+  "gallery": [
+    {
+      "id": "g1",
+      "src": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+      "alt": "Tajarin al ragù d'anatra appena impiattati",
+      "category": "piatti"
+    },
+    {
+      "id": "g2",
+      "src": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80",
+      "alt": "Sala da pranzo della trattoria",
+      "category": "ambiente"
+    },
+    {
+      "id": "g3",
+      "src": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80",
+      "alt": "Brasato al Barolo con polenta",
+      "category": "piatti"
+    },
+    {
+      "id": "g4",
+      "src": "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80",
+      "alt": "Dettaglio della cucina piemontese",
+      "category": "cucina"
+    },
+    {
+      "id": "g5",
+      "src": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80",
+      "alt": "Tavoli all'aperto della trattoria",
+      "category": "ambiente"
+    },
+    {
+      "id": "g6",
+      "src": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=800&q=80",
+      "alt": "Agnolotti del Plin freschi",
+      "category": "piatti"
+    },
+    {
+      "id": "g7",
+      "src": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800&q=80",
+      "alt": "Vitello tonnato con capperi",
+      "category": "piatti"
+    },
+    {
+      "id": "g8",
+      "src": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80",
+      "alt": "Cantina dei vini piemontesi",
+      "category": "ambiente"
+    },
+    {
+      "id": "g9",
+      "src": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&q=80",
+      "alt": "Bunet al cacao con crema",
+      "category": "piatti"
+    }
+  ],
+  "social": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/locandalacostanza/",
+      "handle": "Locanda La Costanza"
+    }
+  ]
+}

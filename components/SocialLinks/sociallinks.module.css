@@ -1,0 +1,32 @@
+.list {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  list-style: none;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: rgba(245, 241, 232, 0.6);
+  text-decoration: none;
+  transition: color var(--transition), transform var(--transition);
+  padding: 6px;
+  border-radius: var(--radius-sm);
+}
+
+.link:hover {
+  color: var(--color-oro);
+  transform: translateY(-2px);
+}
+
+.label {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Variant for withLabel */
+.withLabel .link {
+  gap: 0.5rem;
+}
